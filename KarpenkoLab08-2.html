@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота 8-2. Єдність стилів через контейнер style</title>
+
+    <style>
+        p, div {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 18px;
+            font-style: italic;
+            line-height: 1.7;
+            color: #212121;
+            text-align: justify;
+            text-indent: 2em;                    
+            margin: 0 0 1.2em 0;
+            padding: 15px 20px;
+            background: #fafafa;
+            border-left: 5px solid #d32f2f;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 {
+            font-weight: bold;
+            text-align: center;
+            color: #d32f2f;
+            font-style: normal;
+        }
+
+        h1 {
+            font-size: 2.6em;
+            margin: 0.5em 0;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin: 2em 0 1em 0;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px 12%;
+            background: #f0f0f0;
+        }
+
+        img {
+            display: block;
+            max-width: 90%;
+            margin: 2em auto;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Лабораторна робота 8-2</h1>
+    <h2>Єдність стильового оформлення абзаців і блоків</h2>
+
+    <p>
+        Це звичайний абзац, оформлений за допомогою загального стилю для тегів p та div. 
+        Він має курсивне начертання, червоний рядок 2 em, відступи, тінь, червону смугу зліва та світлий фон.
+    </p>
+
+    <div>
+        Це блок div, але виглядає абсолютно однаково з абзацами вище і нижче. 
+        Завдяки тому, що в селекторі style вказано p, div — обидва елементи отримують однакове форматування.
+    </div>
+
+    <p>
+        Ще один абзац. Текст вирівняний по ширині, міжрядковий інтервал комфортний для читання, 
+        а колірна гама створює приємне візуальне сприйняття.
+    </p>
+
+    <div>
+        Усередині цього div може бути будь-який вміст: кілька рядків, 
+        <strong>жирний текст</strong>, 
+        <em>курсив</em> чи навіть 
+        <u>підкреслений</u>. 
+        Але зовнішнє оформлення блоку залишається таким самим, як у всіх інших p і div.
+    </div>
+
+    <p>
+        Такий підхід дозволяє швидко і легко забезпечити єдиний стиль великої кількості текстових блоків 
+        без необхідності прописувати class чи inline-стилі для кожного елемента окремо.
+    </p>
+
+    <div>
+        Висновок: використання спільного селектора p, div у контейнері &lt;style&gt; 
+        гарантує абсолютну єдність оформлення всіх текстових контейнерів на сторінці.
+    </div>
+
+</body>
+</html>
